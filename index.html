@@ -50,6 +50,7 @@
                 <h2>News 📢</h2>
                 <ul>
                   <li><strong>Nov 30, 2026:</strong> I will attend <strong>NeurIPS 2026</strong> in <strong>Atlanta</strong> (Dec 9–13) to present <a href="https://arxiv.org/abs/2608.28988"><em>B<sup>3</sup>-PWL</em></a>. Feel free to reach out if you'd like to chat about efficient agents, efficient ML, or anything else!</li>
+                  <li><strong>Nov 27, 2026:</strong> New preprint <a href="https://arxiv.org/abs/2611.38285"><em>Sparse Attention with Entropy-Triggered KV Refresh</em></a> is out on arXiv! We find that sparse-attention errors hurt most at high-entropy decoding steps, and propose SparseRepairer to refresh the KV cache with full attention exactly there.</li>
                   <li><strong>Oct 21, 2026:</strong> Our paper <a href="https://doi.org/10.1021/acsomega.6c11324"><em>Oblique Back-Illumination Microscopy Enables Phase-Gradient Optical Sensing of Malaria-Induced Intracellular Heterogeneity</em></a> was published in <strong>ACS Omega</strong>.</li>
                   <li><strong>Sep 24, 2026:</strong> Our paper <a href="https://arxiv.org/abs/2608.28988"><em>B<sup>3</sup>-PWL: GPU-Batched Branch-and-Bound for Piecewise-Linear Optimization with SOS2 Constraints</em></a> was accepted by <strong>NeurIPS 2026</strong>.</li>
                   <li><strong>Aug 29, 2026:</strong> New preprint <a href="https://arxiv.org/abs/2608.28988"><em>B<sup>3</sup>-PWL: GPU-Batched Branch-and-Bound for Piecewise-Linear Optimization with SOS2 Constraints</em></a> is out on arXiv.</li>
@@ -70,6 +71,33 @@
             </tr>
           </tbody></table>
           <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+
+          <!-- Paper: SparseRepairer -->
+          <tr>
+            <td style="padding:16px;width:20%;vertical-align:middle">
+              <div class="one">
+                <img src='images/sparserepairer.png' width=100%>
+              </div>
+            </td>
+            <td style="padding:8px;width:80%;vertical-align:middle">
+              <a href="https://arxiv.org/abs/2611.38285">
+                <span class="papertitle">Sparse Attention with Entropy-Triggered KV Refresh</span>
+              </a>
+              <br>
+              <strong>Yilin Guan</strong>,
+              Sungwon Kim,
+              Tianjian Li,
+              Daniel Khashabi
+              <br>
+              <em>arXiv</em>, 2026
+              <br>
+              <a href="https://arxiv.org/abs/2611.38285">arXiv</a>
+              <p></p>
+              <p>
+                Sparse-attention errors are most harmful at high-entropy decoding steps, mostly through errors inherited in the KV cache. SparseRepairer uses sparse next-token entropy to trigger a full-attention KV refresh — up to 18.0 points higher accuracy and 49.1% shorter generations than Quest, and dense-level accuracy with 23.6% lower wall-clock time.
+              </p>
+            </td>
+          </tr>
 
           <!-- Paper: B3-PWL -->
           <tr>
