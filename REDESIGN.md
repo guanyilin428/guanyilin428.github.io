@@ -9,13 +9,17 @@ The current published site was preserved on 18 December 2026, before the redesig
 - ZIP snapshot: `../website-backups/guanyilin428.github.io-before-paper-2026-12-18.zip`.
 - Design branch: `redesign/paper-homepage`.
 
+The first paper-style design is also preserved at tag `paper-homepage-v1-2026-12-18` (commit `6ef55f6`) and `archive/paper-v1/index.html`.
+
 ## Preview
 
-Double-click `Preview.command`, then open <http://127.0.0.1:8765>. The previous version is available through the footer link. You can also open `index.html` directly in a browser; the site has no build step or JavaScript dependency.
+Double-click `Preview.command`, then open <http://127.0.0.1:8765>. The footer links to both the original homepage and the first paper design. You can also open `index.html` directly in a browser; the site has no build step or JavaScript dependency.
 
 ## Design
 
-Inspired by the paper-style layout of <https://ofey.me/>. The implementation uses original HTML and CSS: a paper title and affiliation, an abstract, numbered sections, a figure caption, cross-references, and a bibliography. All five existing publications, author lists, external links, descriptions, and figures remain available. Publication descriptions and figures are always visible, including when printing; only earlier news uses a native HTML disclosure control. Figures retain their original aspect ratios and fill their available column width.
+The current layout follows the user's Desktop screenshot `截屏2026-12-18 02.20.15.png`, refining the original inspiration from <https://ofey.me/>. It uses Times-style typography, a centered author block with bracketed links, a vertical arXiv-style margin note, a photograph beside the abstract, Research beside a ruled News table, and two columns of publications with figure thumbnails and red venue labels.
+
+All five existing publication titles, full author lists, paper links, descriptions, and figures remain available. Publication summaries and all eight dated news updates are always visible, including when printing. Figures retain their original aspect ratios and link to the full image. Only verified links are included; the screenshot's placeholder CV and paper-code links are not reproduced.
 
 Research is framed around the limits of intelligence under finite resource constraints. It includes efficient agent systems, efficient machine learning, and an interest in AI for Science informed by biology olympiad participation in high school and a background in optimization.
 
@@ -25,10 +29,10 @@ The original homepage's Jon Barron attribution remains in the archived version. 
 
 - `index.html`: biography, news, and publication entries.
 - `stylesheet.css`: desktop, mobile, and print styles.
-- `archive/2026-12-18/`: keep this snapshot unchanged.
+- `archive/2026-12-18/` and `archive/paper-v1/`: keep these snapshots unchanged.
 
 To inspect the old version in Git, use `git show homepage-before-paper-2026-12-18:index.html`. For a complete old checkout without changing the design branch, use `git worktree add ../guanyilin428-homepage-original backup/homepage-before-paper-2026-12-18`.
 
 ## Validation
 
-Content checks confirm that the five publication titles, author lists, descriptions, eight news entries, and original content links are preserved. Local asset paths, internal anchors, accessibility labels, CSS syntax, and the backup snapshots were checked. Browser visual inspection is pending because browser/computer-use permissions were unavailable in this session; responsive and print styles are implemented but have not been visually verified in a browser.
+Content checks compare the five publication titles, author lists, descriptions, and figure sources with the saved first design. The News table retains all eight dates and updates in shorter wording. Local asset paths, internal anchors, table headers, accessibility labels, CSS syntax, and the backup snapshots are checked. Browser visual inspection remains pending: the browser access host is unavailable, and native Chrome access timed out. Responsive and print styles are implemented but have not been visually verified in a browser.
