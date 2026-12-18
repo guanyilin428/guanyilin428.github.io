@@ -17,7 +17,7 @@ Double-click `Preview.command`, then open <http://127.0.0.1:8765>. The footer li
 
 ## Design
 
-The current layout follows the user's Desktop screenshot `截屏2026-12-18 02.20.15.png`, refining the original inspiration from <https://ofey.me/>. It uses Times-style typography, a centered author block with bracketed links, a vertical arXiv-style margin note, the abstract on the left and a photograph on the right, Research beside a ruled News table, and two columns of publications with figure thumbnails and red venue labels. The page is up to 1240px wide; the desktop portrait is 260px wide. The header retains the university affiliation without a degree-status line.
+The current layout follows the user's Desktop screenshot `截屏2026-12-18 02.20.15.png`, refining the original inspiration from <https://ofey.me/>. It uses Times-style typography, a centered author block with bracketed links, the abstract on the left and a photograph on the right, Research beside a ruled News table, and two columns of publications with figure thumbnails and red venue labels. The page is up to 1240px wide with a plain white background and modest side padding; the desktop portrait is 260px wide. The header retains the university affiliation without a degree-status line. The gray outer background, paper shadow, and vertical margin annotation were removed at the user's request.
 
 All five existing publication titles, full author lists, paper links, descriptions, and figures remain available. Publication summaries and all eight dated news updates are always visible, including when printing. Figures retain their original aspect ratios and link to the full image. Only verified links are included; the screenshot's placeholder CV and paper-code links are not reproduced.
 
