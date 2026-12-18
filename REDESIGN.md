@@ -38,3 +38,7 @@ To inspect the old version in Git, use `git show homepage-before-paper-2026-12-1
 ## Validation
 
 Content checks compare the five publication titles, author lists, descriptions, and figure sources with the saved first design. The News table retains all eight dates and updates in shorter wording. Local asset paths, internal anchors, table headers, accessibility labels, CSS syntax, and the backup snapshots are checked. Browser visual inspection remains pending: the browser access host is unavailable, and native Chrome access timed out. Responsive and print styles are implemented but have not been visually verified in a browser.
+
+## Saved before returning to the original template
+
+The final published paper layout, including the SparseRepairer Code link, is preserved in `archive/paper-final-2026-12-18/`. The proposed wider publication-row layout and its comparison toggle are preserved in `archive/paper-reading-2026-12-18/`. Both use saved stylesheets independent of the active homepage. Tag `paper-homepage-saved-2026-12-18` preserves this complete snapshot.
