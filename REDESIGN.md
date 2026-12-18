@@ -1,44 +1,28 @@
-# Paper-style homepage
+# Homepage templates and saved versions
 
-The current published site was preserved on 18 December 2026, before the redesign.
+## Active homepage
 
-- Baseline commit: `954754a`.
-- Git tag: `homepage-before-paper-2026-12-18`.
-- Backup branch: `backup/homepage-before-paper-2026-12-18`.
-- Browsable copy: `archive/2026-12-18/index.html`.
-- ZIP snapshot: `../website-backups/guanyilin428.github.io-before-paper-2026-12-18.zip`.
-- Design branch: `redesign/paper-homepage`.
+The user requested a return to the original Jon Barron template on 18 December 2026. `index.html` now uses the original 900px layout, Lato typography, biography with the portrait on the right, News list, and one publication per row. `stylesheet.css` is restored unchanged from the original snapshot, with a versioned URL to refresh browser caches.
 
-The first paper-style design is also preserved at tag `paper-homepage-v1-2026-12-18` (commit `6ef55f6`) and `archive/paper-v1/index.html`.
+The newer research content remains: the question about the boundaries of intelligence under finite resource constraints; efficient inference, agent systems, optimization, and AI for Science; biology olympiad participation in high school. The Research section uses the original template's table structure. All five publications retain their figures, full author lists, summaries, and paper links. SparseRepairer and Dynamic Speculative Agent Planning retain their Code links. Research citations link to stable publication anchors.
 
-## Preview
+Jon Barron's attribution is restored in the active footer. The paper designs retain their acknowledgment of Fei Sun's homepage, and the active footer links to those saved versions.
 
-Double-click `Preview.command`, then open <http://127.0.0.1:8765>. The footer links to both the original homepage and the first paper design. You can also open `index.html` directly in a browser; the site has no build step or JavaScript dependency.
+## Preserved versions
 
-## Design
+- Original pre-redesign website: `archive/2026-12-18/`, tag `homepage-before-paper-2026-12-18`, branch `backup/homepage-before-paper-2026-12-18`, baseline commit `954754a`.
+- Original ZIP backup: `../website-backups/guanyilin428.github.io-before-paper-2026-12-18.zip`.
+- First paper design: `archive/paper-v1/`, tag `paper-homepage-v1-2026-12-18` at `6ef55f6`.
+- Final published paper design, including the SparseRepairer Code link: `archive/paper-final-2026-12-18/`.
+- Proposed single-column publication layout with comparison toggle: `archive/paper-reading-2026-12-18/`.
+- Complete snapshot before restoring the original template: tag `paper-homepage-saved-2026-12-18` at `b6f4ed3`. It includes both the final paper design and the comparison draft, each with an independent saved stylesheet.
 
-The current layout follows the user's Desktop screenshot `截屏2026-12-18 02.20.15.png`, refining the original inspiration from <https://ofey.me/>. It uses Times-style typography, a centered author block with bracketed links, the abstract on the left and a photograph on the right, Research beside a ruled News table, and two columns of publications with figure thumbnails and red venue labels. The content is up to 1144px wide, matching the content width of the previous 1240px wrapper after its side padding. The desktop portrait is 260px wide. The header retains the university affiliation without a degree-status line.
+Keep the archive snapshots unchanged. They share the repository's original image assets.
 
-The background is uniformly white, with no page frame, shadow, or separately colored side regions. Following ofey.me, the arXiv-style annotation sits outside the content and is fixed 30px from the browser's left edge, vertically centered. It is hidden on narrow screens and in print. The stylesheet URL is versioned so browsers request the updated layout.
+## Preview and deployment
 
-All five existing publication titles, full author lists, paper links, descriptions, and figures remain available. Publication summaries and all eight dated news updates are always visible, including when printing. Figures retain their original aspect ratios and link to the full image. Only verified links are included; the screenshot's placeholder CV and paper-code links are not reproduced.
-
-Research is framed around the limits of intelligence under finite resource constraints. It includes efficient agent systems, efficient machine learning, and an interest in AI for Science informed by biology olympiad participation in high school and a background in optimization.
-
-The original homepage's Jon Barron attribution remains in the archived version. GitHub Pages publishes from `master`; the design was developed on `redesign/paper-homepage`. Both earlier designs remain available through the footer links and the saved Git tags.
-
-## Editing
-
-- `index.html`: biography, news, and publication entries.
-- `stylesheet.css`: desktop, mobile, and print styles.
-- `archive/2026-12-18/` and `archive/paper-v1/`: keep these snapshots unchanged.
-
-To inspect the old version in Git, use `git show homepage-before-paper-2026-12-18:index.html`. For a complete old checkout without changing the design branch, use `git worktree add ../guanyilin428-homepage-original backup/homepage-before-paper-2026-12-18`.
+Double-click `Preview.command`, or run `/usr/bin/python3 -m http.server 8765 --bind 127.0.0.1`, then open <http://127.0.0.1:8765/>. No build step is required. The saved versions are accessible through the footer links. GitHub Pages deploys `master`.
 
 ## Validation
 
-Content checks compare the five publication titles, author lists, descriptions, and figure sources with the saved first design. The News table retains all eight dates and updates in shorter wording. Local asset paths, internal anchors, table headers, accessibility labels, CSS syntax, and the backup snapshots are checked. Browser visual inspection remains pending: the browser access host is unavailable, and native Chrome access timed out. Responsive and print styles are implemented but have not been visually verified in a browser.
-
-## Saved before returning to the original template
-
-The final published paper layout, including the SparseRepairer Code link, is preserved in `archive/paper-final-2026-12-18/`. The proposed wider publication-row layout and its comparison toggle are preserved in `archive/paper-reading-2026-12-18/`. Both use saved stylesheets independent of the active homepage. Tag `paper-homepage-saved-2026-12-18` preserves this complete snapshot.
+Verify publication content and links, research content, internal anchors, local image and stylesheet paths, saved-version stylesheets, and CSS syntax. Check the deployed HTML and versioned stylesheet after pushing. Browser visual inspection is unavailable because browser access and computer-use permissions are unavailable; do not claim visual verification.
