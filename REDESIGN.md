@@ -15,7 +15,9 @@ Double-click `Preview.command`, then open <http://127.0.0.1:8765>. The previous 
 
 ## Design
 
-Inspired by the paper-style layout of <https://ofey.me/>. The implementation uses original HTML and CSS: a paper title and affiliation, an abstract, numbered sections, a figure caption, cross-references, and a bibliography. All five existing publications, author lists, external links, descriptions, and figures remain available. Earlier news and paper descriptions use native HTML disclosure controls.
+Inspired by the paper-style layout of <https://ofey.me/>. The implementation uses original HTML and CSS: a paper title and affiliation, an abstract, numbered sections, a figure caption, cross-references, and a bibliography. All five existing publications, author lists, external links, descriptions, and figures remain available. Publication descriptions and figures are always visible, including when printing; only earlier news uses a native HTML disclosure control. Figures retain their original aspect ratios and fill their available column width.
+
+Research is framed around the limits of intelligence under finite resource constraints. It includes efficient agent systems, efficient machine learning, and an interest in AI for Science informed by biology olympiad participation in high school and a background in optimization.
 
 The original homepage's Jon Barron attribution remains in the archived version. New work is on the design branch; the published `master` branch is unchanged by the redesign.
 
