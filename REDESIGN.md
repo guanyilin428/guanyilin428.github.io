@@ -2,7 +2,9 @@
 
 ## Active homepage
 
-The user requested a return to the original Jon Barron template on 18 December 2026. `index.html` now uses the original 900px layout, Lato typography, biography with the portrait on the right, News list, and one publication per row. `stylesheet.css` is restored unchanged from the original snapshot, with a versioned URL to refresh browser caches.
+The user requested a return to the original Jon Barron template on 18 December 2026. `index.html` retains the Jon Barron layout, Lato typography, biography with the portrait on the right, News list, and one publication per row. Following the user’s spacing feedback, the content width is now 1080px, body text is 16px with 1.7 line height, and paragraphs, news updates, and publications have more space. Publication figures use their natural aspect ratio instead of a fixed square. Mobile layouts stack the introduction and publication figures to avoid squeezing the text. The stylesheet URL is versioned to refresh browser caches.
+
+Email, Google Scholar, GitHub, LinkedIn, and X are clickable inline SVG icons, with accessible names, hover titles, visible keyboard focus, and 44px click targets. Their destinations are unchanged. Icons are bundled directly into the HTML; no external icon font, script, or runtime request is required. See `THIRD_PARTY_NOTICES.md` for the Bootstrap Icons license.
 
 The newer research content remains: the question about the boundaries of intelligence under finite resource constraints; efficient inference, agent systems, optimization, and AI for Science; biology olympiad participation in high school. The Research section uses the original template's table structure. All five publications retain their figures, full author lists, summaries, and paper links. SparseRepairer and Dynamic Speculative Agent Planning retain their Code links. Research citations link to stable publication anchors.
 
