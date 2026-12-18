@@ -17,13 +17,13 @@ Double-click `Preview.command`, then open <http://127.0.0.1:8765>. The footer li
 
 ## Design
 
-The current layout follows the user's Desktop screenshot `截屏2026-12-18 02.20.15.png`, refining the original inspiration from <https://ofey.me/>. It uses Times-style typography, a centered author block with bracketed links, a vertical arXiv-style margin note, a photograph beside the abstract, Research beside a ruled News table, and two columns of publications with figure thumbnails and red venue labels.
+The current layout follows the user's Desktop screenshot `截屏2026-12-18 02.20.15.png`, refining the original inspiration from <https://ofey.me/>. It uses Times-style typography, a centered author block with bracketed links, a vertical arXiv-style margin note, the abstract on the left and a photograph on the right, Research beside a ruled News table, and two columns of publications with figure thumbnails and red venue labels. The page is up to 1240px wide; the desktop portrait is 260px wide. The header retains the university affiliation without a degree-status line.
 
 All five existing publication titles, full author lists, paper links, descriptions, and figures remain available. Publication summaries and all eight dated news updates are always visible, including when printing. Figures retain their original aspect ratios and link to the full image. Only verified links are included; the screenshot's placeholder CV and paper-code links are not reproduced.
 
 Research is framed around the limits of intelligence under finite resource constraints. It includes efficient agent systems, efficient machine learning, and an interest in AI for Science informed by biology olympiad participation in high school and a background in optimization.
 
-The original homepage's Jon Barron attribution remains in the archived version. New work is on the design branch; the published `master` branch is unchanged by the redesign.
+The original homepage's Jon Barron attribution remains in the archived version. GitHub Pages publishes from `master`; the design was developed on `redesign/paper-homepage`. Both earlier designs remain available through the footer links and the saved Git tags.
 
 ## Editing
 
